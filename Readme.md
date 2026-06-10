@@ -373,5 +373,7 @@ minio==7.2.3
 | Snowflake connection refused | Verify `SNOWFLAKE_ACCOUNT` format: `abc12345.us-east-1` (no `.snowflakecomputing.com`) |
 
 ---
+## Dashboard:
+[Dashboard](https://github.com/Anwar-saadaoui/Crypto_Dashboard.git)
 
 *Generated for Crypto Pipeline Project — CoinGecko → MinIO → Snowflake → Tableau*
